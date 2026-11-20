@@ -14,10 +14,10 @@ INSERT INTO school (code, name, buildings) VALUES ('MAGOK', '마곡 마곡나루
 INSERT INTO school (code, name, buildings) VALUES ('GVALLEY-GURO', 'G밸리 구로디지털단지', 349) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('GVALLEY-GASAN', 'G밸리 가산디지털단지', 349) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('SANGAM', '상암 디지털미디어시티', 348) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
-INSERT INTO school (code, name, buildings) VALUES ('BUSAN-CENTUM', '부산 센텀시티', 152) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('BUSAN-CENTUM', '부산 센텀시티', 151) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('BUSAN-MUNHYEON', '부산 문현 금융단지', 350) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('BUSAN-SEOMYEON', '부산 서면', 350) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
-INSERT INTO school (code, name, buildings) VALUES ('DAEGU-BEOMEO', '대구 범어', 156) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('DAEGU-BEOMEO', '대구 범어', 155) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('DAEJEON-DUNSAN', '대전 둔산', 239) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('GWANGJU-SANGMU', '광주 상무지구', 350) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('INCHEON-SONGDO', '인천 송도', 75) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
@@ -64,6 +64,13 @@ INSERT INTO school (code, name, buildings) VALUES ('GANGNAM-GUOFFICE', '강남 �
 INSERT INTO school (code, name, buildings) VALUES ('BUCHEON-CHUNUI', '부천 춘의·원미', 350) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('DONGDAEMUN', '도심 동대문', 350) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('BUNDANG-SUNAE', '분당 수내', 116) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
-INSERT INTO school (code, name, buildings) VALUES ('ULSAN-INNOCITY', '울산 혁신도시', 292) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('ULSAN-INNOCITY', '울산 혁신도시', 294) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('ITAEWON', '용산 이태원', 350) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
 INSERT INTO school (code, name, buildings) VALUES ('INCHEON-GANSEOK', '인천 간석', 347) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('PYEONGTAEK-GODEOK', '평택 고덕 삼성캠퍼스', 348) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('ICHEON-HYNIX', '이천 SK하이닉스', 259) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('CHEONGJU-HYNIX', '청주 SK하이닉스·청주산단', 344) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('CHANGWON-NATIONAL', '창원 국가산단', 349) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('GUMI-1', '구미 1공단', 316) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('GUMI-3', '구미 3공단', 350) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;
+INSERT INTO school (code, name, buildings) VALUES ('ULSAN-HHI', '울산 HD현대중공업', 345) ON CONFLICT (code) DO UPDATE SET name = excluded.name, buildings = excluded.buildings;

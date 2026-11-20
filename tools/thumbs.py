@@ -70,6 +70,7 @@ FOCUS = {"yangjae": "현대자동차그룹 본사", "daechi-dogok": "린스퀘�
          "cheonan-4": "신세계푸드 천안공장", "magok": "LG사이언스파크", "sangam": "상암 MBC 사옥", "hapjeong": "YG 엔터테인먼트 신사옥",
          "seongnae": "JYP엔터테인먼트", "seongsu": "SM엔터테인먼트 (D TOWER)", "uiwang-pogil": "에이스 청계타워",
          "itaewon": "몬드리안 서울 이태원", "bucheon-chunui": "부천테크노밸리 U1 center",
+         "changwon-national": "LG전자 창원2공장", "gumi-3": "삼성전자2공장",
          "ulsan-innocity": "한국동서발전 본관"}   # the landmark the area is named after or the issue asked for, when the biggest building is something else
 
 
@@ -149,7 +150,8 @@ def shoot(aid, w=1200, h=630):
         tgt = json.load(urllib.request.urlopen(urllib.request.Request(f"http://127.0.0.1:{port}/json/new?about:blank", method="PUT"), timeout=10))
         ws = WS(tgt["webSocketDebuggerUrl"])
         ws.call("Emulation.setDeviceMetricsOverride", width=w, height=h, deviceScaleFactor=1, mobile=False)
-        ws.call("Page.enable"); ws.call("Page.navigate", url=f"{BASE}/{aid}/?thumb=1")
+        # xmas=0: thumbnails keep the all-year look, so a card shot in December matches the rest after the season
+        ws.call("Page.enable"); ws.call("Page.navigate", url=f"{BASE}/{aid}/?thumb=1&xmas=0")
         for _ in range(240):                                    # wait for the engine's test handle
             r = ws.call("Runtime.evaluate", expression="!!(window.__cau && window.__cau.deep)", returnByValue=True)
             if r.get("result", {}).get("value"): break

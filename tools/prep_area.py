@@ -37,7 +37,8 @@ OFF_NAME = re.compile(r"아파트|빌라|주택|오피스텔|초등학교|중학
                       r"문화원$|주한|시민회관|구민회관|세종문화회관|고덕문화회관|"
                       r"대통령|관저|청와대|장례|주상복합|구립|시립|국립|도립|기술교육원|(도로|차량|등록|시설|승무|수도|하수|녹지|공원)사업소|민원|아동교육|"
                       r"타워팰리스|엠프리스|르웨스트|미르웰|드미라벨|아카데미스위트|[Pp]ost ?[Vv]ille|VIEW$|자원화시설|겸재정선미술관|식물문화센터|역\(\d호선\)|"
-                      r"관사|도민의집|통일관|통계사무소|발전연구원|아트홀|공연장|소극장|정수장|관제센터|어린이회관|경기장|체육관|구민|청소년수련관|청소년청년센터|대학|교사동|오피앙|에테르노|엠밸리|고용복지|복지공단|한강자이|피엔폴루스|루시아 청담|^[가-힣]{1,3}암$")   # 11-09: 창원 도지사 관사·공공기관·시립 공연장, 의왕 절·정수장   # 11-09: 한남 대통령 관저, 대치 타워팰리스, 마곡 시니어 주거·오피스텔   # public culture halls (city/district-run), foreign cultural centres   # apartment complexes named ○○마을 (판교 봇들마을·백현마을), 과천 lot names   # 11-09: 과천 단독주택 lots, row houses, public halls, power plants    # temples the 사찰/절$ rule misses (11-08)
+                      r"관사|도민의집|통일관|통계사무소|발전연구원|아트홀|공연장|소극장|정수장|관제센터|어린이회관|경기장|체육관|구민|청소년수련관|청소년청년센터|대학|교사동|오피앙|에테르노|엠밸리|고용복지|복지공단|한강자이|피엔폴루스|루시아 청담|^[가-힣]{1,3}암$|"
+                      r"원룸|가스터빈|스팀터빈|터빈발전|배열회수보일러|열병합|월류수|건강보험공단|국민연금공단|스위첸\s*웰츠타워|경로당|행복타운|행복주택|임대주택")   # 11-20: rented one-rooms, a fab's own gas-turbine power plant (locked like 발전소), city sewage works, welfare agencies (like 복지공단), 울산 스위첸 웰츠타워 apartments   # 11-09: 창원 도지사 관사·공공기관·시립 공연장, 의왕 절·정수장   # 11-09: 한남 대통령 관저, 대치 타워팰리스, 마곡 시니어 주거·오피스텔   # public culture halls (city/district-run), foreign cultural centres   # apartment complexes named ○○마을 (판교 봇들마을·백현마을), 과천 lot names   # 11-09: 과천 단독주택 lots, row houses, public halls, power plants    # temples the 사찰/절$ rule misses (11-08)
 
 
 # homes without a use code (e.g. all of Daegu in 건물통합정보): apartment brands, and complex blocks numbered "101동"
@@ -61,13 +62,14 @@ def ko_name(t):
 
 # label only (the lock rules above see the raw name): VWorld names like "고잔동 632-7 판매시설 (홍길동)" carry the owner's
 # name, so the address and use go and only a company in the brackets is kept; unit numbers like "(제7호)" or "823-2" go
-COMPANY = re.compile(r"\(주\)|㈜|주식회사|\(유\)|유한|회사|산업|공업|교역|전자|테크|화학|빌딩|센터|주차장|교육|엔터|[A-Za-z]{2,}")
+COMPANY = re.compile(r"\(주\)|㈜|주식회사|\(유\)|유한|회사|산업|공업|교역|전자|테크|화학|빌딩|센터|주차장|교육|엔터|공장$|[A-Za-z]{2,}")
 
 
 def label(n):
     n = n.strip()
     if re.search(r"허가|^no\.?\s*\d", n, re.I): return ""          # "건축허가번호(93-311호)", "NO. 160": permit numbers, not names
-    m = re.match(r"^\S*[동가리로길]\s*\d+(?:-\d+)?(?:번지)?(?:외\s*\d+\s*필지)?(?:\s+(.*))?$", n)   # "상대원동 1318-1외1필지 (owner)", "삼정동 308-5"; not "○○벨리 2차"
+    # "상대원동 1318-1외1필지 (owner)", "삼정동 308-5", "고덕면 방축리 285-3 공장 (company)"; not "○○벨리 2차"
+    m = re.match(r"^(?:\S+[읍면]\s+)?\S*[동가리로길]\s*\d+(?:-\d+)?(?:번지)?(?:외\s*\d+\s*필지)?(?:\s+(.*))?$", n)
     if m:
         rest = m.group(1) or ""
         b = re.match(r".*\s\((.+)\)\s*$", " " + rest)
@@ -75,13 +77,20 @@ def label(n):
     m = re.match(r"^\S*[동리읍면]\s+\S*시설\s*\((.+)\)$", n)        # "도원동  제2종근린생활시설 (김창배)": no lot number
     if m: n = m.group(1) if COMPANY.search(m.group(1)) else ""
     if re.fullmatch(r"[가-힣]{2,4}\s*건축물", n): return ""                # "박우태 건축물": an owner's name
+    # "노영화씨창고", "고분기씨 숙박시설 신축공사": Mr. ○○'s (not companies like "케이씨씨 공장", "제이씨 빌딩")
+    if re.fullmatch(r"[가-힣]{2,4}씨\s*(?:창고|공장|건물|주택|사무실|상가|축사)", n) or re.match(r"[가-힣]{3}씨\s.*(?:신축|증축|공사)", n):
+        return ""
     m = re.match(r"^(?:공장|창고|사무소|상가|건물|근린생활시설|판매시설|공장동|사무동)\s*\((.+)\)$", n)   # "공장 (윤태영)": a use word + the owner
     if m: n = m.group(1) if COMPANY.search(m.group(1)) else ""
-    # owner names after a company: "그랜드건설(주)대표;임도영", "HB한남동빌딩 ((주)에이치비콥 문성준)"; a 3-syllable word
-    # ending like 공장·지점·본관·연구소 is a place, not a person
+    # owner names after a company: "그랜드건설(주)대표;임도영", "(주)에이블씨엔씨 대표자 서영필", "HB한남동빌딩 ((주)에이치비콥 문성준)";
+    # a 3-syllable word ending like 공장·지점·본관·연구소 is a place, not a person
     person = r"[가-힣]{2}[가-힣](?<![장점관소사터딩워동실층호])"
-    n = re.sub(r"\s*대표[;:]?\s*" + person + r"(\)?)$", r"\1", n)
+    n = re.sub(r"\s*대표(?:자|이사)?[;:]?\s*" + person + r"(\)?)$", r"\1", n)
     n = re.sub(r"((?:\(주\)|㈜|주식회사)[^()\s]*)\s+" + person + r"(\)?)$", r"\1\2", n)
+    # the building register keeps a company's old name: SK하이닉스's fabs are still "현대전자" / "LG반도체", and
+    # HD현대중공업 (renamed 2023) is still "현대중공업"
+    n = re.sub(r"^(?:현대전자|LG반도체|엘지반도체|하이닉스반도체)(?=\s|\d|$)", "SK하이닉스", n)
+    n = re.sub(r"^현대중공업", "HD현대중공업", n)
     return n if len(re.sub(r"[\W\d_제호층내]", "", n)) >= 2 else ""
 
 

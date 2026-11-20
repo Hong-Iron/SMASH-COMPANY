@@ -689,5 +689,82 @@
   "anchor": "인천교통공사(경인로 674, 37.46982,126.70864) — 이슈 #76",
   "region": "인천 남동구",
   "nameEn": "Incheon Ganseok"
+ },
+ "pyeongtaek-godeok": {
+  "district": "평택",
+  "name": "고덕 삼성캠퍼스",
+  "lat": 37.0328,
+  "lon": 127.0555,
+  "size": 2400,
+  "anchor": "삼성전자 평택캠퍼스(삼성로 114, 37.03543,127.05335) 반도체 라인과 서쪽 신축 부지 — 이슈 #2 #49 #220",
+  "region": "경기 평택시 고덕동",
+  "nameEn": "Pyeongtaek Godeok Samsung Campus",
+  "added": "2026-11-20"
+ },
+ "icheon-hynix": {
+  "district": "이천",
+  "name": "SK하이닉스",
+  "lat": 37.2509,
+  "lon": 127.4825,
+  "size": 1400,
+  "anchor": "SK하이닉스 이천캠퍼스(경충대로 2091, 37.25298,127.48069) — 이슈 #47",
+  "region": "경기 이천시 부발읍",
+  "nameEn": "Icheon SK hynix",
+  "added": "2026-11-20"
+ },
+ "cheongju-hynix": {
+  "district": "청주",
+  "name": "SK하이닉스·청주산단",
+  "lat": 36.6516,
+  "lon": 127.4281,
+  "size": 1400,
+  "anchor": "SK하이닉스 청주 2캠퍼스(2순환로 959, 36.64920,127.42452)·4캠퍼스(에스케이로 120, 36.65546,127.43051)·3공장(직지대로 337) — 이슈 #48",
+  "region": "충북 청주시 흥덕구",
+  "nameEn": "Cheongju SK hynix",
+  "added": "2026-11-20"
+ },
+ "changwon-national": {
+  "district": "창원",
+  "name": "국가산단",
+  "lat": 35.2087,
+  "lon": 128.6618,
+  "size": 1400,
+  "anchor": "LG전자 창원(웅남동, 35.20993,128.66540) 서쪽 창원국가산업단지 — 이슈 #144",
+  "region": "경남 창원시 성산구",
+  "nameEn": "Changwon National Industrial Complex",
+  "added": "2026-11-20"
+ },
+ "gumi-1": {
+  "district": "구미",
+  "name": "1공단",
+  "lat": 36.1051,
+  "lon": 128.3889,
+  "size": 1400,
+  "anchor": "구미국가산단 1단지, 한화시스템·삼성전자 구미1사업장(1공단로 244, 36.10158,128.39284)과 LG디스플레이 공단동 — 이슈 #172",
+  "region": "경북 구미시 공단동",
+  "nameEn": "Gumi Industrial Complex 1",
+  "added": "2026-11-20"
+ },
+ "gumi-3": {
+  "district": "구미",
+  "name": "3공단",
+  "lat": 36.1096,
+  "lon": 128.4099,
+  "size": 1400,
+  "anchor": "삼성전자 구미2사업장(3공단3로 302, 36.11031,128.41150)·LG디스플레이 임수동(36.11114,128.40889) — 이슈 #193",
+  "region": "경북 구미시 임수동",
+  "nameEn": "Gumi Industrial Complex 3",
+  "added": "2026-11-20"
+ },
+ "ulsan-hhi": {
+  "district": "울산",
+  "name": "HD현대중공업",
+  "lat": 35.5214,
+  "lon": 129.4401,
+  "size": 2400,
+  "anchor": "HD현대중공업 울산조선소 도크와 조립 공장(방어진순환도로 1000 남쪽)",
+  "region": "울산 동구",
+  "nameEn": "Ulsan HD Hyundai Heavy Industries",
+  "added": "2026-11-20"
  }
 }
