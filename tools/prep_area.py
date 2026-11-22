@@ -24,7 +24,7 @@ TEX = 4096      # ground texture size
 OFF_TYPES = {"apartments", "residential", "house", "detached", "semidetached_house", "terrace", "dormitory",
              "school", "kindergarten", "university", "college", "hospital", "clinic", "church", "temple",
              "chapel", "mosque", "shrine", "government", "public", "civic", "fire_station", "police",
-             "military", "embassy", "train_station", "transportation"}
+             "military", "embassy", "train_station", "transportation", "officetel"}
 OFF_NAME = re.compile(r"아파트|빌라|주택|오피스텔|초등학교|중학교|고등학교|학교|유치원|어린이집|교회|성당|사찰|절$|병원|의원|"
                       r"보건|주민센터|행정복지센터|구청|시청|소방|경찰|파출소|지구대|군부대|대사관|영사관|도서관|청사|정부|[가-힣]{2,}청(\s|$)|"
                       r"법원|검찰|세무서|등기소|우체국|의회|국회|선거관리|병무|119|안전센터|복지관|커뮤니티센터|요양|노인|\d{3,4}동$|^\d{3,4}$|"
@@ -38,7 +38,9 @@ OFF_NAME = re.compile(r"아파트|빌라|주택|오피스텔|초등학교|중학
                       r"대통령|관저|청와대|장례|주상복합|구립|시립|국립|도립|기술교육원|(도로|차량|등록|시설|승무|수도|하수|녹지|공원)사업소|민원|아동교육|"
                       r"타워팰리스|엠프리스|르웨스트|미르웰|드미라벨|아카데미스위트|[Pp]ost ?[Vv]ille|VIEW$|자원화시설|겸재정선미술관|식물문화센터|역\(\d호선\)|"
                       r"관사|도민의집|통일관|통계사무소|발전연구원|아트홀|공연장|소극장|정수장|관제센터|어린이회관|경기장|체육관|구민|청소년수련관|청소년청년센터|대학|교사동|오피앙|에테르노|엠밸리|고용복지|복지공단|한강자이|피엔폴루스|루시아 청담|^[가-힣]{1,3}암$|"
-                      r"원룸|가스터빈|스팀터빈|터빈발전|배열회수보일러|열병합|월류수|건강보험공단|국민연금공단|스위첸\s*웰츠타워|경로당|행복타운|행복주택|임대주택")   # 11-20: rented one-rooms, a fab's own gas-turbine power plant (locked like 발전소), city sewage works, welfare agencies (like 복지공단), 울산 스위첸 웰츠타워 apartments   # 11-09: 창원 도지사 관사·공공기관·시립 공연장, 의왕 절·정수장   # 11-09: 한남 대통령 관저, 대치 타워팰리스, 마곡 시니어 주거·오피스텔   # public culture halls (city/district-run), foreign cultural centres   # apartment complexes named ○○마을 (판교 봇들마을·백현마을), 과천 lot names   # 11-09: 과천 단독주택 lots, row houses, public halls, power plants    # temples the 사찰/절$ rule misses (11-08)
+                      r"원룸|가스터빈|스팀터빈|터빈발전|배열회수보일러|열병합|월류수|건강보험공단|국민연금공단|스위첸\s*웰츠타워|경로당|행복타운|행복주택|임대주택|"
+                      r"오퓨런스|보보카운티|^센터스퀘어$|리쳄블|바비엥|프레이저플레이스|홈즈스테이|소미스테이|[Vv]ill$|"
+                      r"정토회|침례회|신학|디지털포렌식|법률구조공단|공관(\s|$)|상수도|아리수|자치회관|자원봉사센터|공부방|민주당|국민의힘|중앙당사")   # 11-22: 서초 오퓨런스·등촌 보보카운티뷰·센터스퀘어 apartments, 충정로 SK리쳄블 officetel, serviced residences (바비엥, 프레이저플레이스, 홈즈스테이), 근린 rooms (소미스테이, Esquisse-Vill), 정토회관·침례회 총회·신학연구원, 대검 포렌식센터, 법률구조공단, 베트남 공관, city water HQs, 동 자치회관, 구 자원봉사센터, 청소년공부방, party HQs   # 11-20: rented one-rooms, a fab's own gas-turbine power plant (locked like 발전소), city sewage works, welfare agencies (like 복지공단), 울산 스위첸 웰츠타워 apartments   # 11-09: 창원 도지사 관사·공공기관·시립 공연장, 의왕 절·정수장   # 11-09: 한남 대통령 관저, 대치 타워팰리스, 마곡 시니어 주거·오피스텔   # public culture halls (city/district-run), foreign cultural centres   # apartment complexes named ○○마을 (판교 봇들마을·백현마을), 과천 lot names   # 11-09: 과천 단독주택 lots, row houses, public halls, power plants    # temples the 사찰/절$ rule misses (11-08)
 
 
 # homes without a use code (e.g. all of Daegu in 건물통합정보): apartment brands, and complex blocks numbered "101동"
@@ -296,6 +298,25 @@ MIL = [(r, min(p[0] for p in r), max(p[0] for p in r), min(p[1] for p in r), max
 OVR = json.loads((ROOT / "overrides.json").read_text(encoding="utf-8")).get(AID, {}) if (ROOT / "overrides.json").exists() else {}
 
 
+# areas.json lockVW (11-22, 등촌·독산·충정로 mix offices with villas): the VWorld record matched to a building can be the
+# 도로명주소 entry with no use code while the 건물통합정보 entry under it says 다세대주택, so any record covering half the
+# footprint with a home/care/worship use, or a complex name like "다가구용단독주택(9가구)" or "고시원", locks it
+DC_OFF = re.compile(r"주택|아파트(?!형)|기숙사|고시원|노인정|경로당|어린이집|유치원|사제관|요양|원룸|다세대|다가구")
+VW_BAD = [v for v in vw if v["area"] > 0 and (v["use"] in VW_OFF or DC_OFF.search(v.get("dc") or "")
+                                              or (v["use"] not in VW_USE and APT_NAME.search(v.get("dc") or "")
+                                                  and not WORK_NAME.search(v.get("dc") or "")))
+          ] if AREA.get("lockVW") else []   # 서초 "마제스타시티" = 힐스테이트 서리풀 102동; not 지식산업센터 "에이스 7차"
+# a work word that keeps an untyped building breakable under lockVW (KTDS Co.,Ltd, 316 TOWER, 서울남부터미널)
+BARE_WORK = re.compile(WORK_NAME.pattern + r"|(?i:tower|building|bldg|center|centre|plaza|square|office|co\.|ltd|inc\b|corp)|"
+                       r"터미널|\(주\)|㈜|주식회사|회사|은행|증권|보험|그룹|홀딩스|공장|창고|물류|상사|본사|지점|지사|연구소|연구원|"
+                       r"모터스|자동차|정비|신문|방송|주차|주유소|마트|백화점|상가|시장|극장")
+
+
+def vw_home(b):
+    return any(abs(v["c"][0] - b["c"][0]) < 120 and abs(v["c"][1] - b["c"][1]) < 120 and overlap(b["ring"], v["ring"]) >= 0.5
+               for v in VW_BAD)
+
+
 def height_of(b):
     t = b["tags"]
     o = OVR.get(b["osm"])
@@ -320,7 +341,7 @@ def height_of(b):
 
 
 out = []
-n_resid = 0
+n_resid = n_vw = 0
 for b in items:
     if b.get("skip"): continue
     t = b["tags"]
@@ -346,6 +367,13 @@ for b in items:
     if not off and AREA.get("lockLow") and h < 4 * 3.8 + 1.5 and not WORK_NAME.search(name):
         off = True; n_resid += 1
     if not off and MIL and on_resid(b["c"], MIL): off = True
+    # lockVW: ... and a villa-height building nothing types (no use code, OSM building=yes, no shop) whose name has no
+    # work word is taken for a villa (등촌 해오름·태성빌라, VWorld search: 주거용공동주택); towers like 여의도 앵커원 or
+    # 페어몬트 앰배서더 have no use code either, so the rule stops at 30 m
+    if not off and AREA.get("lockVW"):
+        bare = btype in ("yes", None, "part") and not (v and v["use"]) and not (t.get("shop") or t.get("amenity")) and h < 30
+        if vw_home(b) or (parent and vw_home(parent)) or (bare and not BARE_WORK.search(name + " " + addr)):
+            off = True; n_vw += 1
     # overrides.json "work": an office the map data calls a home (SM 사옥 = 아크로 서울포레스트 D TOWER, OSM building=apartments)
     ov = OVR.get(b["osm"]) or {}
     if ov.get("work"): off = False; btype = "office"
@@ -495,5 +523,5 @@ prep = {"id": AID, "lat": LAT0, "lon": LON0, "size": SIZE, "zbase": round(ZBASE,
 (RAW / "prep.json").write_text(json.dumps(prep, ensure_ascii=False), encoding="utf-8")
 kinds = {}
 for b in out: kinds[b["kind"]] = kinds.get(b["kind"], 0) + 1
-print(f"{AID}: {len(out)} buildings {kinds}, {n_resid} unknown low homes locked, trees {len(trees)}, terrain {nx}x{nx} relief {zgrid.max():.1f} m, "
+print(f"{AID}: {len(out)} buildings {kinds}, {n_resid} unknown low homes locked, " + (f"{n_vw} more by lockVW, " if AREA.get("lockVW") else "") + f"trees {len(trees)}, terrain {nx}x{nx} relief {zgrid.max():.1f} m, "
       f"tallest {max(b['h'] for b in out):.0f} m")

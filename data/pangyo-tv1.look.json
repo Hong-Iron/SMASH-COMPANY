@@ -715,11 +715,6 @@
 "winW": 0.8,
 "winH": 0.75
 },
-"b/158": {
-"style": "concrete",
-"wall": "#a9a7a0",
-"glass": "#2d3b47"
-},
 "b/159": {
 "style": "tan",
 "wall": "#b0a99c",

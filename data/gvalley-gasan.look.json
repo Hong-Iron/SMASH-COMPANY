@@ -1448,6 +1448,11 @@
 "wall": "#9a9893",
 "glass": "#28313a"
 },
+"b/1637": {
+"style": "ribbon",
+"wall": "#c9c8c2",
+"glass": "#2b353f"
+},
 "b/1638": {
 "style": "tan",
 "wall": "#c4bcae",
@@ -1702,11 +1707,6 @@
 "b/1814": {
 "style": "ribbon",
 "wall": "#bab8b0",
-"glass": "#33404a"
-},
-"b/1815": {
-"style": "tan",
-"wall": "#c4bcae",
 "glass": "#33404a"
 },
 "b/1817": {

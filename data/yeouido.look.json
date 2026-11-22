@@ -1,54 +1,23 @@
 {
-"b/0": {
-"style": "ribbon",
-"wall": "#bab8b0",
+"b/1": {
+"style": "tan",
+"wall": "#9a9893",
 "glass": "#2b353f"
 },
-"b/2": {
-"style": "concrete",
-"wall": "#c9c8c2",
-"glass": "#2d3b47"
-},
-"b/3": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#b8bec3",
-"frame": "#4a5157"
-},
-"b/4": {
-"style": "glass",
-"glass": "#3a5266",
-"wall": "#c2c6c8",
-"frame": "#2b3036"
-},
-"b/5": {
-"style": "glass",
-"glass": "#3d4f57",
-"wall": "#a9b2ba",
-"frame": "#2b3036"
-},
-"b/6": {
-"style": "concrete",
-"wall": "#d3d0c8",
-"glass": "#2d3b47"
-},
 "b/7": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#9fa8ae",
-"frame": "#7d858b"
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
 },
 "b/8": {
-"style": "glass",
-"glass": "#2f4a5c",
-"wall": "#9fa8ae",
-"frame": "#4a5157"
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#33404a"
 },
 "b/9": {
-"style": "glass",
-"glass": "#506470",
-"wall": "#8f989f",
-"frame": "#2b3036"
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#28313a"
 },
 "b/10": {
 "style": "glass",
@@ -69,22 +38,25 @@
 "frame": "#7d858b"
 },
 "b/13": {
-"style": "concrete",
-"wall": "#c9c8c2",
-"glass": "#33404a"
+"style": "glass",
+"glass": "#506470",
+"wall": "#a9b2ba",
+"frame": "#4a5157"
 },
 "b/14": {
-"style": "concrete",
-"wall": "#b0a99c",
-"glass": "#28313a"
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#a9b2ba",
+"frame": "#2b3036"
 },
 "b/15": {
-"style": "ribbon",
-"wall": "#a9a7a0",
-"glass": "#2b353f"
+"style": "glass",
+"glass": "#36494f",
+"wall": "#9fa8ae",
+"frame": "#2b3036"
 },
 "b/16": {
-"style": "ribbon",
+"style": "concrete",
 "wall": "#bab8b0",
 "glass": "#2d3b47"
 },
@@ -94,31 +66,42 @@
 "glass": "#33404a"
 },
 "b/18": {
-"style": "ribbon",
-"wall": "#bab8b0",
-"glass": "#28313a"
+"style": "glass",
+"glass": "#3d4f57",
+"wall": "#b8bec3",
+"frame": "#4a5157"
 },
 "b/19": {
-"style": "ribbon",
+"style": "concrete",
 "wall": "#c4bcae",
 "glass": "#2b353f"
 },
-"b/24": {
+"b/20": {
 "style": "glass",
-"glass": "#36494f",
-"wall": "#9fa8ae",
-"frame": "#4a5157"
+"glass": "#44586a",
+"wall": "#c2c6c8",
+"frame": "#2b3036"
 },
-"b/25": {
-"style": "concrete",
-"wall": "#bab8b0",
-"glass": "#2d3b47"
+"b/21": {
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#c2c6c8",
+"frame": "#3a3f44"
+},
+"b/22": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#33404a"
+},
+"b/23": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#28313a"
 },
 "b/26": {
-"style": "glass",
-"glass": "#506470",
-"wall": "#b8bec3",
-"frame": "#3a3f44"
+"style": "ribbon",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
 },
 "b/27": {
 "style": "concrete",
@@ -136,92 +119,88 @@
 "wall": "#a9a7a0",
 "glass": "#2b353f"
 },
+"b/30": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#a9b2ba",
+"frame": "#2b3036"
+},
 "b/31": {
-"style": "ribbon",
+"style": "concrete",
 "wall": "#a9a7a0",
 "glass": "#33404a"
 },
-"b/37": {
+"b/32": {
 "style": "glass",
-"glass": "#44586a",
-"wall": "#c2c6c8",
+"glass": "#4a5a63",
+"wall": "#9fa8ae",
 "frame": "#7d858b"
 },
-"b/41": {
-"style": "concrete",
-"wall": "#b0a99c",
-"glass": "#33404a"
+"b/33": {
+"style": "glass",
+"glass": "#44586a",
+"wall": "#8f989f",
+"frame": "#4a5157"
 },
-"b/42": {
+"b/34": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#2b353f"
+},
+"b/35": {
 "style": "ribbon",
 "wall": "#9a9893",
+"glass": "#2d3b47"
+},
+"b/37": {
+"style": "ribbon",
+"wall": "#c4bcae",
 "glass": "#28313a"
+},
+"b/45": {
+"style": "glass",
+"glass": "#36494f",
+"wall": "#c2c6c8",
+"frame": "#2b3036"
+},
+"b/46": {
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#a9b2ba",
+"frame": "#3a3f44"
 },
 "b/47": {
-"style": "ribbon",
-"wall": "#c9c8c2",
-"glass": "#28313a"
+"style": "glass",
+"glass": "#506470",
+"wall": "#9fa8ae",
+"frame": "#7d858b"
 },
 "b/48": {
-"style": "ribbon",
+"style": "concrete",
 "wall": "#b0a99c",
 "glass": "#2b353f"
 },
 "b/49": {
-"style": "concrete",
+"style": "ribbon",
 "wall": "#d3d0c8",
 "glass": "#2d3b47"
 },
-"b/50": {
-"style": "concrete",
-"wall": "#bab8b0",
-"glass": "#33404a"
-},
-"b/51": {
-"style": "ribbon",
-"wall": "#9a9893",
-"glass": "#28313a"
-},
-"b/52": {
-"style": "ribbon",
-"wall": "#bab8b0",
-"glass": "#28313a"
-},
-"b/56": {
-"style": "ribbon",
-"wall": "#a9a7a0",
-"glass": "#28313a"
-},
-"b/57": {
-"style": "ribbon",
-"wall": "#b0a99c",
-"glass": "#2b353f"
-},
-"b/66": {
-"style": "ribbon",
-"wall": "#bab8b0",
-"glass": "#28313a"
-},
-"b/68": {
-"style": "concrete",
-"wall": "#bab8b0",
-"glass": "#2d3b47"
-},
-"b/69": {
-"style": "ribbon",
-"wall": "#9a9893",
-"glass": "#33404a"
-},
-"b/70": {
-"style": "ribbon",
-"wall": "#c9c8c2",
-"glass": "#28313a"
-},
-"b/71": {
+"b/60": {
 "style": "glass",
-"glass": "#44586a",
-"wall": "#a9b2ba",
+"glass": "#506470",
+"wall": "#c2c6c8",
 "frame": "#2b3036"
+},
+"b/61": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#c2c6c8",
+"frame": "#3a3f44"
+},
+"b/63": {
+"style": "concrete",
+"wall": "#a9a7a0",
+"glass": "#2d3b47"
 },
 "b/73": {
 "style": "concrete",
@@ -233,380 +212,90 @@
 "wall": "#d3d0c8",
 "glass": "#33404a"
 },
-"b/75": {
-"style": "glass",
-"glass": "#36494f",
-"wall": "#b8bec3",
-"frame": "#2b3036"
-},
-"b/76": {
-"style": "glass",
-"glass": "#2f4a5c",
-"wall": "#b8bec3",
-"frame": "#2b3036"
-},
-"b/77": {
-"style": "ribbon",
-"wall": "#bab8b0",
-"glass": "#2d3b47"
-},
-"b/78": {
-"style": "concrete",
-"wall": "#9a9893",
-"glass": "#2d3b47"
-},
 "b/79": {
-"style": "ribbon",
+"style": "concrete",
 "wall": "#c9c8c2",
 "glass": "#33404a"
 },
 "b/80": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#9fa8ae",
-"frame": "#2b3036"
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#28313a"
 },
 "b/81": {
-"style": "concrete",
+"style": "ribbon",
 "wall": "#a9a7a0",
 "glass": "#2b353f"
 },
 "b/82": {
-"style": "glass",
-"glass": "#3d4f57",
-"wall": "#8f989f",
-"frame": "#3a3f44"
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
 },
 "b/83": {
-"style": "glass",
-"glass": "#4a5a63",
-"wall": "#b8bec3",
-"frame": "#7d858b"
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#33404a"
 },
 "b/84": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#b8bec3",
-"frame": "#4a5157"
-},
-"b/85": {
-"style": "concrete",
-"wall": "#9a9893",
+"style": "ribbon",
+"wall": "#bab8b0",
 "glass": "#28313a"
-},
-"b/86": {
-"style": "glass",
-"glass": "#3d4f57",
-"wall": "#a9b2ba",
-"frame": "#2b3036"
 },
 "b/87": {
-"style": "glass",
-"glass": "#4a5a63",
-"wall": "#a9b2ba",
-"frame": "#3a3f44"
-},
-"b/88": {
-"style": "glass",
-"glass": "#36494f",
-"wall": "#9fa8ae",
-"frame": "#7d858b"
-},
-"b/89": {
-"style": "glass",
-"glass": "#2f4a5c",
-"wall": "#a9b2ba",
-"frame": "#4a5157"
-},
-"b/90": {
-"style": "glass",
-"glass": "#506470",
-"wall": "#8f989f",
-"frame": "#4a5157"
-},
-"b/91": {
-"style": "glass",
-"glass": "#2c3e4e",
-"wall": "#b8bec3",
-"frame": "#2b3036"
-},
-"b/92": {
-"style": "concrete",
-"wall": "#d3d0c8",
-"glass": "#2d3b47"
-},
-"b/93": {
-"style": "glass",
-"glass": "#2f4a5c",
-"wall": "#c2c6c8",
-"frame": "#7d858b"
-},
-"b/94": {
-"style": "glass",
-"glass": "#506470",
-"wall": "#a9b2ba",
-"frame": "#4a5157"
-},
-"b/95": {
-"style": "glass",
-"glass": "#2c3e4e",
-"wall": "#a9b2ba",
-"frame": "#4a5157"
-},
-"b/96": {
-"style": "glass",
-"glass": "#4a5a63",
-"wall": "#9fa8ae",
-"frame": "#2b3036"
-},
-"b/97": {
-"style": "ribbon",
-"wall": "#a9a7a0",
-"glass": "#33404a"
-},
-"b/98": {
-"style": "concrete",
-"wall": "#b0a99c",
-"glass": "#33404a"
-},
-"b/100": {
-"style": "glass",
-"glass": "#4a5a63",
-"wall": "#b8bec3",
-"frame": "#4a5157"
-},
-"b/101": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#c2c6c8",
-"frame": "#2b3036"
-},
-"b/102": {
-"style": "concrete",
-"wall": "#bab8b0",
-"glass": "#33404a"
-},
-"b/104": {
-"style": "ribbon",
-"wall": "#c9c8c2",
-"glass": "#28313a"
-},
-"b/105": {
-"style": "glass",
-"glass": "#36494f",
-"wall": "#9fa8ae",
-"frame": "#4a5157"
-},
-"b/106": {
-"style": "glass",
-"glass": "#2f4a5c",
-"wall": "#8f989f",
-"frame": "#2b3036"
-},
-"b/107": {
 "style": "concrete",
 "wall": "#c4bcae",
-"glass": "#33404a"
-},
-"b/108": {
-"style": "tan",
-"wall": "#d3d0c8",
-"glass": "#28313a"
-},
-"b/109": {
-"style": "concrete",
-"wall": "#b0a99c",
-"glass": "#2b353f"
-},
-"b/110": {
-"style": "tan",
-"wall": "#9a9893",
 "glass": "#2d3b47"
 },
-"b/111": {
-"style": "ribbon",
-"wall": "#bab8b0",
-"glass": "#2d3b47"
-},
-"b/116": {
-"style": "ribbon",
-"wall": "#b0a99c",
-"glass": "#33404a"
-},
-"b/118": {
-"style": "tan",
-"wall": "#bab8b0",
-"glass": "#28313a"
-},
-"b/119": {
-"style": "tan",
-"wall": "#9a9893",
-"glass": "#2b353f"
-},
-"b/125": {
-"style": "ribbon",
-"wall": "#b0a99c",
-"glass": "#2d3b47"
-},
-"b/151": {
-"style": "ribbon",
-"wall": "#d3d0c8",
-"glass": "#28313a"
-},
-"b/152": {
-"style": "concrete",
-"wall": "#bab8b0",
-"glass": "#2b353f"
-},
-"b/153": {
-"style": "glass",
-"glass": "#2f4a5c",
-"wall": "#9fa8ae",
-"frame": "#3a3f44"
-},
-"b/154": {
-"style": "concrete",
-"wall": "#bab8b0",
-"glass": "#33404a"
-},
-"b/155": {
-"style": "glass",
-"glass": "#2c3e4e",
-"wall": "#8f989f",
-"frame": "#4a5157"
-},
-"b/156": {
-"style": "glass",
-"glass": "#36494f",
-"wall": "#b8bec3",
-"frame": "#2b3036"
-},
-"b/157": {
-"style": "ribbon",
-"wall": "#c4bcae",
-"glass": "#2b353f"
-},
-"b/158": {
-"style": "glass",
-"glass": "#506470",
-"wall": "#c2c6c8",
-"frame": "#3a3f44"
-},
-"b/159": {
-"style": "concrete",
-"wall": "#b0a99c",
-"glass": "#33404a"
-},
-"b/160": {
+"b/103": {
 "style": "concrete",
 "wall": "#9a9893",
 "glass": "#28313a"
 },
-"b/161": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#9fa8ae",
-"frame": "#4a5157"
-},
-"b/163": {
-"style": "concrete",
-"wall": "#c9c8c2",
+"b/134": {
+"style": "ribbon",
+"wall": "#bab8b0",
 "glass": "#2d3b47"
 },
 "b/164": {
-"style": "glass",
-"glass": "#4a5a63",
-"wall": "#b8bec3",
-"frame": "#7d858b"
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#33404a"
 },
 "b/165": {
 "style": "tan",
 "wall": "#a9a7a0",
 "glass": "#28313a"
 },
-"b/166": {
-"style": "concrete",
-"wall": "#b0a99c",
-"glass": "#2b353f"
-},
-"b/167": {
-"style": "glass",
-"glass": "#3d4f57",
-"wall": "#a9b2ba",
-"frame": "#2b3036"
-},
-"b/168": {
-"style": "glass",
-"glass": "#2c3e4e",
-"wall": "#a9b2ba",
-"frame": "#3a3f44"
-},
-"b/169": {
-"style": "glass",
-"glass": "#36494f",
-"wall": "#9fa8ae",
-"frame": "#7d858b"
-},
-"b/170": {
-"style": "concrete",
-"wall": "#bab8b0",
-"glass": "#28313a"
-},
-"b/171": {
-"style": "concrete",
-"wall": "#9a9893",
-"glass": "#2b353f"
-},
 "b/172": {
-"style": "glass",
-"glass": "#2c3e4e",
-"wall": "#b8bec3",
-"frame": "#2b3036"
-},
-"b/173": {
-"style": "concrete",
-"wall": "#c4bcae",
-"glass": "#33404a"
-},
-"b/174": {
-"style": "glass",
-"glass": "#2f4a5c",
-"wall": "#c2c6c8",
-"frame": "#7d858b"
+"style": "tan",
+"wall": "#c9c8c2",
+"glass": "#2d3b47"
 },
 "b/175": {
-"style": "concrete",
+"style": "ribbon",
 "wall": "#c4bcae",
 "glass": "#28313a"
 },
 "b/177": {
-"style": "tan",
+"style": "ribbon",
 "wall": "#bab8b0",
 "glass": "#2d3b47"
 },
 "b/178": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#a9b2ba",
-"frame": "#3a3f44"
+"style": "ribbon",
+"wall": "#d3d0c8",
+"glass": "#33404a"
 },
 "b/179": {
-"style": "glass",
-"glass": "#3a5266",
-"wall": "#8f989f",
-"frame": "#7d858b"
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#28313a"
 },
 "b/180": {
-"style": "glass",
-"glass": "#3d4f57",
-"wall": "#b8bec3",
-"frame": "#7d858b"
-},
-"b/181": {
-"style": "glass",
-"glass": "#4a5a63",
-"wall": "#b8bec3",
-"frame": "#4a5157"
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#2b353f"
 },
 "b/182": {
 "style": "glass",
@@ -615,14 +304,15 @@
 "frame": "#2b3036"
 },
 "b/183": {
-"style": "concrete",
+"style": "ribbon",
 "wall": "#a9a7a0",
 "glass": "#33404a"
 },
 "b/184": {
-"style": "concrete",
-"wall": "#b0a99c",
-"glass": "#28313a"
+"style": "glass",
+"glass": "#506470",
+"wall": "#a9b2ba",
+"frame": "#7d858b"
 },
 "b/185": {
 "style": "glass",
@@ -636,13 +326,12 @@
 "glass": "#2d3b47"
 },
 "b/187": {
-"style": "glass",
-"glass": "#2f4a5c",
-"wall": "#8f989f",
-"frame": "#2b3036"
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#33404a"
 },
 "b/188": {
-"style": "concrete",
+"style": "ribbon",
 "wall": "#bab8b0",
 "glass": "#33404a"
 },
@@ -675,21 +364,26 @@
 "glass": "#28313a"
 },
 "b/194": {
+"style": "ribbon",
+"wall": "#9a9893",
+"glass": "#2b353f"
+},
+"b/195": {
 "style": "glass",
-"glass": "#4a5a63",
-"wall": "#9fa8ae",
-"frame": "#3a3f44"
+"glass": "#44586a",
+"wall": "#8f989f",
+"frame": "#7d858b"
 },
 "b/196": {
-"style": "tan",
-"wall": "#9a9893",
-"glass": "#2d3b47"
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#9fa8ae",
+"frame": "#4a5157"
 },
 "b/197": {
-"style": "glass",
-"glass": "#3d4f57",
-"wall": "#b8bec3",
-"frame": "#2b3036"
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#33404a"
 },
 "b/198": {
 "style": "glass",
@@ -708,38 +402,89 @@
 "wall": "#b0a99c",
 "glass": "#2d3b47"
 },
-"b/212": {
-"style": "concrete",
-"wall": "#d3d0c8",
-"glass": "#28313a"
-},
-"b/213": {
+"b/201": {
 "style": "glass",
-"glass": "#3a5266",
-"wall": "#b8bec3",
-"frame": "#2b3036"
-},
-"b/214": {
-"style": "concrete",
-"wall": "#9a9893",
-"glass": "#2b353f"
-},
-"b/215": {
-"style": "concrete",
-"wall": "#a9a7a0",
-"glass": "#2d3b47"
-},
-"b/216": {
-"style": "glass",
-"glass": "#36494f",
-"wall": "#a9b2ba",
+"glass": "#506470",
+"wall": "#9fa8ae",
 "frame": "#4a5157"
 },
-"b/217": {
+"b/202": {
 "style": "glass",
-"glass": "#2f4a5c",
+"glass": "#2c3e4e",
+"wall": "#9fa8ae",
+"frame": "#2b3036"
+},
+"b/203": {
+"style": "glass",
+"glass": "#36494f",
+"wall": "#8f989f",
+"frame": "#3a3f44"
+},
+"b/204": {
+"style": "concrete",
+"wall": "#bab8b0",
+"glass": "#2b353f"
+},
+"b/205": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#b8bec3",
+"frame": "#7d858b"
+},
+"b/206": {
+"style": "tan",
+"wall": "#c9c8c2",
+"glass": "#33404a"
+},
+"b/207": {
+"style": "glass",
+"glass": "#36494f",
 "wall": "#c2c6c8",
 "frame": "#2b3036"
+},
+"b/209": {
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#c2c6c8",
+"frame": "#3a3f44"
+},
+"b/210": {
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
+},
+"b/211": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#8f989f",
+"frame": "#4a5157"
+},
+"b/213": {
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#2b353f"
+},
+"b/214": {
+"style": "glass",
+"glass": "#3d4f57",
+"wall": "#c2c6c8",
+"frame": "#3a3f44"
+},
+"b/215": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#c2c6c8",
+"frame": "#7d858b"
+},
+"b/216": {
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#33404a"
+},
+"b/217": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#28313a"
 },
 "b/218": {
 "style": "glass",
@@ -748,103 +493,50 @@
 "frame": "#2b3036"
 },
 "b/219": {
-"style": "glass",
-"glass": "#2c3e4e",
-"wall": "#8f989f",
-"frame": "#3a3f44"
-},
-"b/220": {
-"style": "concrete",
-"wall": "#bab8b0",
-"glass": "#33404a"
-},
-"b/221": {
-"style": "concrete",
-"wall": "#9a9893",
-"glass": "#33404a"
-},
-"b/222": {
-"style": "glass",
-"glass": "#506470",
-"wall": "#c2c6c8",
-"frame": "#2b3036"
-},
-"b/223": {
-"style": "concrete",
-"wall": "#c4bcae",
-"glass": "#2b353f"
-},
-"b/224": {
-"style": "glass",
-"glass": "#4a5a63",
-"wall": "#a9b2ba",
-"frame": "#3a3f44"
-},
-"b/225": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#c2c6c8",
-"frame": "#7d858b"
-},
-"b/226": {
-"style": "glass",
-"glass": "#3a5266",
-"wall": "#9fa8ae",
-"frame": "#4a5157"
+"style": "tan",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
 },
 "b/227": {
-"style": "concrete",
+"style": "tan",
 "wall": "#b0a99c",
 "glass": "#28313a"
 },
 "b/228": {
-"style": "concrete",
+"style": "tan",
 "wall": "#9a9893",
 "glass": "#2b353f"
 },
-"b/229": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#b8bec3",
-"frame": "#3a3f44"
+"b/234": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
 },
-"b/247": {
-"style": "tan",
-"wall": "#c9c8c2",
+"b/260": {
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#28313a"
+},
+"b/261": {
+"style": "ribbon",
+"wall": "#b0a99c",
 "glass": "#2b353f"
 },
-"b/254": {
+"b/262": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#2d3b47"
+},
+"b/263": {
 "style": "ribbon",
 "wall": "#bab8b0",
 "glass": "#33404a"
 },
-"b/259": {
-"style": "ribbon",
-"wall": "#c4bcae",
-"glass": "#28313a"
-},
-"b/261": {
-"style": "glass",
-"glass": "#3d4f57",
-"wall": "#b8bec3",
-"frame": "#7d858b"
-},
-"b/262": {
-"style": "glass",
-"glass": "#4a5a63",
-"wall": "#b8bec3",
-"frame": "#4a5157"
-},
-"b/263": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#c2c6c8",
-"frame": "#2b3036"
-},
 "b/264": {
-"style": "concrete",
-"wall": "#9a9893",
-"glass": "#28313a"
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#b8bec3",
+"frame": "#3a3f44"
 },
 "b/265": {
 "style": "concrete",
@@ -852,10 +544,9 @@
 "glass": "#2b353f"
 },
 "b/266": {
-"style": "glass",
-"glass": "#2c3e4e",
-"wall": "#9fa8ae",
-"frame": "#7d858b"
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#2b353f"
 },
 "b/267": {
 "style": "glass",
@@ -863,38 +554,44 @@
 "wall": "#a9b2ba",
 "frame": "#4a5157"
 },
+"b/268": {
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#8f989f",
+"frame": "#2b3036"
+},
 "b/270": {
 "style": "concrete",
 "wall": "#bab8b0",
 "glass": "#2b353f"
 },
-"b/271": {
-"style": "glass",
-"glass": "#36494f",
-"wall": "#c2c6c8",
-"frame": "#7d858b"
-},
 "b/272": {
-"style": "glass",
-"glass": "#44586a",
-"wall": "#b8bec3",
-"frame": "#4a5157"
-},
-"b/273": {
-"style": "concrete",
-"wall": "#c4bcae",
+"style": "ribbon",
+"wall": "#bab8b0",
 "glass": "#33404a"
 },
-"b/274": {
+"b/273": {
 "style": "glass",
-"glass": "#3d4f57",
+"glass": "#3a5266",
+"wall": "#a9b2ba",
+"frame": "#2b3036"
+},
+"b/274": {
+"style": "tan",
+"wall": "#c9c8c2",
+"glass": "#28313a"
+},
+"b/275": {
+"style": "glass",
+"glass": "#4a5a63",
 "wall": "#9fa8ae",
 "frame": "#3a3f44"
 },
 "b/276": {
-"style": "concrete",
-"wall": "#a9a7a0",
-"glass": "#2d3b47"
+"style": "glass",
+"glass": "#44586a",
+"wall": "#8f989f",
+"frame": "#7d858b"
 },
 "b/277": {
 "style": "glass",
@@ -915,14 +612,16 @@
 "frame": "#3a3f44"
 },
 "b/280": {
-"style": "concrete",
-"wall": "#d3d0c8",
-"glass": "#2b353f"
+"style": "glass",
+"glass": "#36494f",
+"wall": "#b8bec3",
+"frame": "#3a3f44"
 },
 "b/281": {
-"style": "concrete",
-"wall": "#c9c8c2",
-"glass": "#2d3b47"
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#a9b2ba",
+"frame": "#7d858b"
 },
 "b/282": {
 "style": "glass",
@@ -931,9 +630,10 @@
 "frame": "#4a5157"
 },
 "b/283": {
-"style": "ribbon",
-"wall": "#a9a7a0",
-"glass": "#28313a"
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#9fa8ae",
+"frame": "#2b3036"
 },
 "b/284": {
 "style": "glass",
@@ -941,20 +641,21 @@
 "wall": "#8f989f",
 "frame": "#2b3036"
 },
-"b/285": {
-"style": "concrete",
-"wall": "#a9a7a0",
-"glass": "#2d3b47"
-},
 "b/286": {
-"style": "ribbon",
+"style": "tan",
 "wall": "#b0a99c",
 "glass": "#2d3b47"
 },
 "b/287": {
-"style": "ribbon",
-"wall": "#d3d0c8",
-"glass": "#33404a"
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#c2c6c8",
+"frame": "#4a5157"
+},
+"b/288": {
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#28313a"
 },
 "b/289": {
 "style": "glass",
@@ -962,15 +663,33 @@
 "wall": "#a9b2ba",
 "frame": "#2b3036"
 },
-"b/292": {
-"style": "tan",
-"wall": "#a9a7a0",
+"b/290": {
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#2d3b47"
+},
+"b/291": {
+"style": "concrete",
+"wall": "#c4bcae",
 "glass": "#33404a"
 },
+"b/292": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#8f989f",
+"frame": "#4a5157"
+},
+"b/293": {
+"style": "glass",
+"glass": "#44586a",
+"wall": "#9fa8ae",
+"frame": "#2b3036"
+},
 "b/294": {
-"style": "concrete",
-"wall": "#d3d0c8",
-"glass": "#2b353f"
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#b8bec3",
+"frame": "#2b3036"
 },
 "b/295": {
 "style": "glass",
@@ -979,25 +698,48 @@
 "frame": "#3a3f44"
 },
 "b/296": {
-"style": "concrete",
-"wall": "#9a9893",
-"glass": "#33404a"
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#c2c6c8",
+"frame": "#7d858b"
 },
 "b/297": {
-"style": "concrete",
-"wall": "#bab8b0",
-"glass": "#28313a"
-},
-"b/298": {
-"style": "tan",
-"wall": "#9a9893",
-"glass": "#2b353f"
-},
-"b/301": {
 "style": "glass",
 "glass": "#36494f",
-"wall": "#9fa8ae",
-"frame": "#7d858b"
+"wall": "#a9b2ba",
+"frame": "#4a5157"
+},
+"b/298": {
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#c2c6c8",
+"frame": "#4a5157"
+},
+"b/299": {
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#2b353f"
+},
+"b/300": {
+"style": "concrete",
+"wall": "#c4bcae",
+"glass": "#2d3b47"
+},
+"b/301": {
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#33404a"
+},
+"b/302": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#28313a"
+},
+"b/303": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#c2c6c8",
+"frame": "#4a5157"
 },
 "b/305": {
 "style": "tan",
@@ -1005,237 +747,1130 @@
 "glass": "#2d3b47"
 },
 "b/306": {
-"style": "tan",
+"style": "concrete",
 "wall": "#bab8b0",
 "glass": "#33404a"
 },
 "b/307": {
-"style": "ribbon",
-"wall": "#c4bcae",
-"glass": "#28313a"
-},
-"b/308": {
 "style": "glass",
-"glass": "#3d4f57",
-"wall": "#8f989f",
+"glass": "#3a5266",
+"wall": "#9fa8ae",
 "frame": "#4a5157"
 },
-"b/309": {
+"b/308": {
 "style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#2b353f"
+},
+"b/309": {
+"style": "ribbon",
 "wall": "#b0a99c",
 "glass": "#2d3b47"
 },
-"b/310": {
-"style": "tan",
-"wall": "#a9a7a0",
-"glass": "#33404a"
+"b/321": {
+"style": "glass",
+"glass": "#3d4f57",
+"wall": "#a9b2ba",
+"frame": "#7d858b"
 },
-"b/311": {
-"style": "tan",
-"wall": "#b0a99c",
+"b/322": {
+"style": "concrete",
+"wall": "#bab8b0",
+"glass": "#2b353f"
+},
+"b/323": {
+"style": "glass",
+"glass": "#44586a",
+"wall": "#9fa8ae",
+"frame": "#4a5157"
+},
+"b/324": {
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#a9b2ba",
+"frame": "#2b3036"
+},
+"b/325": {
+"style": "glass",
+"glass": "#3d4f57",
+"wall": "#8f989f",
+"frame": "#3a3f44"
+},
+"b/326": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#b8bec3",
+"frame": "#7d858b"
+},
+"b/327": {
+"style": "concrete",
+"wall": "#c4bcae",
+"glass": "#2b353f"
+},
+"b/328": {
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
+},
+"b/329": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#a9b2ba",
+"frame": "#2b3036"
+},
+"b/330": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#a9b2ba",
+"frame": "#3a3f44"
+},
+"b/331": {
+"style": "glass",
+"glass": "#36494f",
+"wall": "#9fa8ae",
+"frame": "#7d858b"
+},
+"b/332": {
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#a9b2ba",
+"frame": "#7d858b"
+},
+"b/333": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#8f989f",
+"frame": "#4a5157"
+},
+"b/334": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#b8bec3",
+"frame": "#2b3036"
+},
+"b/335": {
+"style": "concrete",
+"wall": "#c9c8c2",
 "glass": "#28313a"
 },
-"b/313": {
+"b/336": {
+"style": "concrete",
+"wall": "#b0a99c",
+"glass": "#2b353f"
+},
+"b/337": {
+"style": "ribbon",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
+},
+"b/338": {
+"style": "glass",
+"glass": "#3d4f57",
+"wall": "#a9b2ba",
+"frame": "#4a5157"
+},
+"b/360": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/367": {
+"style": "ribbon",
+"wall": "#c9c8c2",
+"glass": "#33404a"
+},
+"b/372": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#33404a"
+},
+"b/375": {
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#2d3b47"
+},
+"b/376": {
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#2d3b47"
+},
+"b/377": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#33404a"
+},
+"b/378": {
+"style": "glass",
+"glass": "#36494f",
+"wall": "#a9b2ba",
+"frame": "#4a5157"
+},
+"b/379": {
+"style": "concrete",
+"wall": "#b0a99c",
+"glass": "#2b353f"
+},
+"b/383": {
+"style": "ribbon",
+"wall": "#c9c8c2",
+"glass": "#28313a"
+},
+"b/388": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#2b353f"
+},
+"b/394": {
 "style": "glass",
 "glass": "#2c3e4e",
 "wall": "#a9b2ba",
 "frame": "#4a5157"
 },
-"b/314": {
+"b/396": {
 "style": "glass",
-"glass": "#36494f",
-"wall": "#c2c6c8",
-"frame": "#2b3036"
+"glass": "#2f4a5c",
+"wall": "#9fa8ae",
+"frame": "#3a3f44"
 },
-"b/317": {
+"b/397": {
 "style": "tan",
-"wall": "#a9a7a0",
-"glass": "#2b353f"
-},
-"b/320": {
-"style": "tan",
-"wall": "#bab8b0",
-"glass": "#33404a"
-},
-"b/321": {
-"style": "ribbon",
-"wall": "#d3d0c8",
+"wall": "#b0a99c",
 "glass": "#28313a"
 },
-"b/322": {
-"style": "tan",
+"b/399": {
+"style": "concrete",
 "wall": "#bab8b0",
-"glass": "#2b353f"
-},
-"b/323": {
-"style": "tan",
-"wall": "#9a9893",
 "glass": "#2d3b47"
 },
-"b/324": {
+"b/400": {
+"style": "glass",
+"glass": "#44586a",
+"wall": "#8f989f",
+"frame": "#2b3036"
+},
+"b/401": {
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#c2c6c8",
+"frame": "#3a3f44"
+},
+"b/402": {
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#28313a"
+},
+"b/403": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#c2c6c8",
+"frame": "#7d858b"
+},
+"b/404": {
 "style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
+},
+"b/407": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#2b353f"
+},
+"b/408": {
+"style": "glass",
+"glass": "#36494f",
+"wall": "#8f989f",
+"frame": "#7d858b"
+},
+"b/409": {
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#2d3b47"
+},
+"b/410": {
+"style": "tan",
 "wall": "#c9c8c2",
 "glass": "#33404a"
 },
-"b/326": {
-"style": "tan",
+"b/411": {
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#28313a"
+},
+"b/415": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#b8bec3",
+"frame": "#2b3036"
+},
+"b/417": {
+"style": "glass",
+"glass": "#44586a",
+"wall": "#c2c6c8",
+"frame": "#3a3f44"
+},
+"b/418": {
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#b8bec3",
+"frame": "#7d858b"
+},
+"b/419": {
+"style": "glass",
+"glass": "#3d4f57",
+"wall": "#a9b2ba",
+"frame": "#4a5157"
+},
+"b/420": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#9fa8ae",
+"frame": "#2b3036"
+},
+"b/422": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#2b353f"
+},
+"b/423": {
+"style": "glass",
+"glass": "#3d4f57",
+"wall": "#b8bec3",
+"frame": "#7d858b"
+},
+"b/424": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#8f989f",
+"frame": "#4a5157"
+},
+"b/425": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#28313a"
+},
+"b/426": {
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#b8bec3",
+"frame": "#2b3036"
+},
+"b/427": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#a9b2ba",
+"frame": "#3a3f44"
+},
+"b/429": {
+"style": "glass",
+"glass": "#36494f",
+"wall": "#a9b2ba",
+"frame": "#4a5157"
+},
+"b/430": {
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#8f989f",
+"frame": "#2b3036"
+},
+"b/431": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#b8bec3",
+"frame": "#2b3036"
+},
+"b/432": {
+"style": "glass",
+"glass": "#3d4f57",
+"wall": "#b8bec3",
+"frame": "#3a3f44"
+},
+"b/433": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#c2c6c8",
+"frame": "#7d858b"
+},
+"b/434": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#28313a"
+},
+"b/437": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#a9b2ba",
+"frame": "#3a3f44"
+},
+"b/438": {
+"style": "glass",
+"glass": "#44586a",
+"wall": "#8f989f",
+"frame": "#7d858b"
+},
+"b/439": {
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#28313a"
+},
+"b/440": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#b8bec3",
+"frame": "#4a5157"
+},
+"b/441": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#c2c6c8",
+"frame": "#2b3036"
+},
+"b/443": {
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#a9b2ba",
+"frame": "#7d858b"
+},
+"b/444": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#9fa8ae",
+"frame": "#4a5157"
+},
+"b/445": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#a9b2ba",
+"frame": "#4a5157"
+},
+"b/446": {
+"style": "glass",
+"glass": "#36494f",
+"wall": "#8f989f",
+"frame": "#2b3036"
+},
+"b/447": {
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#9fa8ae",
+"frame": "#3a3f44"
+},
+"b/448": {
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#b8bec3",
+"frame": "#7d858b"
+},
+"b/449": {
+"style": "concrete",
+"wall": "#bab8b0",
+"glass": "#28313a"
+},
+"b/450": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#b8bec3",
+"frame": "#4a5157"
+},
+"b/451": {
+"style": "ribbon",
+"wall": "#c9c8c2",
+"glass": "#2d3b47"
+},
+"b/452": {
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#c2c6c8",
+"frame": "#3a3f44"
+},
+"b/453": {
+"style": "ribbon",
 "wall": "#a9a7a0",
 "glass": "#28313a"
 },
-"b/328": {
+"b/454": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#28313a"
+},
+"b/455": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/457": {
+"style": "glass",
+"glass": "#506470",
+"wall": "#c2c6c8",
+"frame": "#3a3f44"
+},
+"b/458": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#b8bec3",
+"frame": "#7d858b"
+},
+"b/459": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#2b353f"
+},
+"b/460": {
 "style": "glass",
 "glass": "#2f4a5c",
 "wall": "#c2c6c8",
 "frame": "#4a5157"
 },
-"b/329": {
-"style": "tan",
-"wall": "#b0a99c",
-"glass": "#33404a"
-},
-"b/330": {
-"style": "ribbon",
-"wall": "#9a9893",
-"glass": "#28313a"
-},
-"b/331": {
-"style": "ribbon",
-"wall": "#bab8b0",
-"glass": "#28313a"
-},
-"b/332": {
-"style": "tan",
-"wall": "#9a9893",
-"glass": "#2b353f"
-},
-"b/333": {
-"style": "ribbon",
-"wall": "#c9c8c2",
-"glass": "#2d3b47"
-},
-"b/334": {
-"style": "tan",
-"wall": "#c4bcae",
-"glass": "#33404a"
-},
-"b/335": {
-"style": "tan",
-"wall": "#c9c8c2",
-"glass": "#28313a"
-},
-"b/336": {
-"style": "ribbon",
-"wall": "#b0a99c",
-"glass": "#2b353f"
-},
-"b/337": {
-"style": "tan",
-"wall": "#d3d0c8",
-"glass": "#2d3b47"
-},
-"b/338": {
-"style": "tan",
-"wall": "#bab8b0",
-"glass": "#2d3b47"
-},
-"b/339": {
-"style": "tan",
-"wall": "#9a9893",
-"glass": "#33404a"
-},
-"b/340": {
-"style": "ribbon",
-"wall": "#bab8b0",
-"glass": "#28313a"
-},
-"b/341": {
-"style": "tan",
-"wall": "#c4bcae",
-"glass": "#2b353f"
-},
-"b/342": {
-"style": "ribbon",
-"wall": "#c9c8c2",
-"glass": "#2d3b47"
-},
-"b/343": {
-"style": "tan",
-"wall": "#b0a99c",
-"glass": "#33404a"
-},
-"b/344": {
-"style": "tan",
-"wall": "#a9a7a0",
-"glass": "#33404a"
-},
-"b/345": {
-"style": "tan",
-"wall": "#b0a99c",
-"glass": "#28313a"
-},
-"b/346": {
-"style": "tan",
-"wall": "#d3d0c8",
-"glass": "#2b353f"
-},
-"b/347": {
-"style": "tan",
-"wall": "#bab8b0",
-"glass": "#2d3b47"
-},
-"b/348": {
-"style": "tan",
-"wall": "#d3d0c8",
-"glass": "#33404a"
-},
-"b/350": {
-"style": "tan",
-"wall": "#9a9893",
-"glass": "#28313a"
-},
-"b/351": {
-"style": "ribbon",
-"wall": "#a9a7a0",
-"glass": "#2b353f"
-},
-"b/352": {
-"style": "tan",
-"wall": "#b0a99c",
-"glass": "#2d3b47"
-},
-"b/353": {
-"style": "tan",
-"wall": "#a9a7a0",
-"glass": "#33404a"
-},
-"b/355": {
-"style": "tan",
-"wall": "#d3d0c8",
-"glass": "#2b353f"
-},
-"b/357": {
-"style": "ribbon",
-"wall": "#9a9893",
-"glass": "#2d3b47"
-},
-"b/358": {
-"style": "ribbon",
-"wall": "#c9c8c2",
-"glass": "#33404a"
-},
-"b/359": {
+"b/461": {
 "style": "ribbon",
 "wall": "#c4bcae",
+"glass": "#2d3b47"
+},
+"b/462": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#8f989f",
+"frame": "#3a3f44"
+},
+"b/463": {
+"style": "glass",
+"glass": "#36494f",
+"wall": "#9fa8ae",
+"frame": "#7d858b"
+},
+"b/464": {
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#2b353f"
+},
+"b/465": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#2d3b47"
+},
+"b/466": {
+"style": "glass",
+"glass": "#3d4f57",
+"wall": "#b8bec3",
+"frame": "#2b3036"
+},
+"b/467": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#a9b2ba",
+"frame": "#3a3f44"
+},
+"b/468": {
+"style": "concrete",
+"wall": "#9a9893",
 "glass": "#28313a"
 },
-"b/360": {
+"b/469": {
 "style": "concrete",
 "wall": "#a9a7a0",
 "glass": "#2b353f"
 },
-"b/361": {
+"b/472": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#28313a"
+},
+"b/473": {
+"style": "glass",
+"glass": "#2f4a5c",
+"wall": "#8f989f",
+"frame": "#3a3f44"
+},
+"b/474": {
+"style": "concrete",
+"wall": "#bab8b0",
+"glass": "#2b353f"
+},
+"b/475": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#a9b2ba",
+"frame": "#4a5157"
+},
+"b/476": {
+"style": "tan",
+"wall": "#bab8b0",
+"glass": "#33404a"
+},
+"b/477": {
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#28313a"
+},
+"b/478": {
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#2b353f"
+},
+"b/479": {
 "style": "ribbon",
 "wall": "#c4bcae",
 "glass": "#2d3b47"
+},
+"b/480": {
+"style": "tan",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
+},
+"b/481": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#33404a"
+},
+"b/498": {
+"style": "glass",
+"glass": "#44586a",
+"wall": "#c2c6c8",
+"frame": "#3a3f44"
+},
+"b/499": {
+"style": "glass",
+"glass": "#3a5266",
+"wall": "#b8bec3",
+"frame": "#7d858b"
+},
+"b/500": {
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#33404a"
+},
+"b/501": {
+"style": "glass",
+"glass": "#4a5a63",
+"wall": "#9fa8ae",
+"frame": "#2b3036"
+},
+"b/525": {
+"style": "ribbon",
+"wall": "#d3d0c8",
+"glass": "#28313a"
+},
+"b/527": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#2d3b47"
+},
+"b/529": {
+"style": "concrete",
+"wall": "#b0a99c",
+"glass": "#28313a"
+},
+"b/530": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/531": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
+},
+"b/540": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#2b353f"
+},
+"b/544": {
+"style": "ribbon",
+"wall": "#c9c8c2",
+"glass": "#2b353f"
+},
+"b/549": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#2b353f"
+},
+"b/551": {
+"style": "concrete",
+"wall": "#bab8b0",
+"glass": "#2d3b47"
+},
+"b/565": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
+},
+"b/566": {
+"style": "tan",
+"wall": "#d3d0c8",
+"glass": "#33404a"
+},
+"b/567": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#28313a"
+},
+"b/568": {
+"style": "ribbon",
+"wall": "#d3d0c8",
+"glass": "#2b353f"
+},
+"b/569": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#b8bec3",
+"frame": "#3a3f44"
+},
+"b/570": {
+"style": "glass",
+"glass": "#36494f",
+"wall": "#8f989f",
+"frame": "#7d858b"
+},
+"b/571": {
+"style": "concrete",
+"wall": "#a9a7a0",
+"glass": "#33404a"
+},
+"b/572": {
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#28313a"
+},
+"b/573": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/574": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
+},
+"b/579": {
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#2d3b47"
+},
+"b/596": {
+"style": "concrete",
+"wall": "#c9c8c2",
+"glass": "#2b353f"
+},
+"b/607": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#2d3b47"
+},
+"b/614": {
+"style": "concrete",
+"wall": "#a9a7a0",
+"glass": "#28313a"
+},
+"b/625": {
+"style": "tan",
+"wall": "#d3d0c8",
+"glass": "#2b353f"
+},
+"b/626": {
+"style": "glass",
+"glass": "#44586a",
+"wall": "#b8bec3",
+"frame": "#7d858b"
+},
+"b/627": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#33404a"
+},
+"b/638": {
+"style": "ribbon",
+"wall": "#9a9893",
+"glass": "#28313a"
+},
+"b/671": {
+"style": "glass",
+"glass": "#2c3e4e",
+"wall": "#9fa8ae",
+"frame": "#7d858b"
+},
+"b/749": {
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#2d3b47"
+},
+"b/809": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/863": {
+"style": "tan",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
+},
+"b/961": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/1000": {
+"style": "tan",
+"wall": "#bab8b0",
+"glass": "#2d3b47"
+},
+"b/1057": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
+},
+"b/1059": {
+"style": "tan",
+"wall": "#bab8b0",
+"glass": "#28313a"
+},
+"b/1063": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#33404a"
+},
+"b/1066": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#2d3b47"
+},
+"b/1068": {
+"style": "tan",
+"wall": "#bab8b0",
+"glass": "#28313a"
+},
+"b/1072": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#33404a"
+},
+"b/1073": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#28313a"
+},
+"b/1079": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/1081": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#33404a"
+},
+"b/1086": {
+"style": "tan",
+"wall": "#bab8b0",
+"glass": "#33404a"
+},
+"b/1089": {
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#2b353f"
+},
+"b/1092": {
+"style": "tan",
+"wall": "#9a9893",
+"glass": "#28313a"
+},
+"b/1097": {
+"style": "concrete",
+"wall": "#a9a7a0",
+"glass": "#28313a"
+},
+"b/1099": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#2d3b47"
+},
+"b/1100": {
+"style": "tan",
+"wall": "#bab8b0",
+"glass": "#33404a"
+},
+"b/1105": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#33404a"
+},
+"b/1108": {
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
+},
+"b/1112": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#2b353f"
+},
+"b/1113": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#2d3b47"
+},
+"b/1117": {
+"style": "tan",
+"wall": "#d3d0c8",
+"glass": "#2b353f"
+},
+"b/1119": {
+"style": "tan",
+"wall": "#9a9893",
+"glass": "#33404a"
+},
+"b/1121": {
+"style": "concrete",
+"wall": "#c4bcae",
+"glass": "#2b353f"
+},
+"b/1122": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/1123": {
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#2d3b47"
+},
+"b/1124": {
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#33404a"
+},
+"b/1127": {
+"style": "concrete",
+"wall": "#bab8b0",
+"glass": "#2d3b47"
+},
+"b/1131": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/1132": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
+},
+"b/1134": {
+"style": "tan",
+"wall": "#bab8b0",
+"glass": "#28313a"
+},
+"b/1137": {
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#2d3b47"
+},
+"b/1139": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#28313a"
+},
+"b/1144": {
+"style": "tan",
+"wall": "#d3d0c8",
+"glass": "#28313a"
+},
+"b/1147": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#33404a"
+},
+"b/1150": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#2b353f"
+},
+"b/1154": {
+"style": "tan",
+"wall": "#c9c8c2",
+"glass": "#28313a"
+},
+"b/1157": {
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#33404a"
+},
+"b/1161": {
+"style": "tan",
+"wall": "#bab8b0",
+"glass": "#2d3b47"
+},
+"b/1163": {
+"style": "tan",
+"wall": "#c9c8c2",
+"glass": "#28313a"
+},
+"b/1170": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#2d3b47"
+},
+"b/1192": {
+"style": "tan",
+"wall": "#d3d0c8",
+"glass": "#2b353f"
+},
+"b/1209": {
+"style": "ribbon",
+"wall": "#b0a99c",
+"glass": "#33404a"
+},
+"b/1211": {
+"style": "tan",
+"wall": "#bab8b0",
+"glass": "#2b353f"
+},
+"b/1212": {
+"style": "ribbon",
+"wall": "#d3d0c8",
+"glass": "#2b353f"
+},
+"b/1217": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#2d3b47"
+},
+"b/1222": {
+"style": "tan",
+"wall": "#c9c8c2",
+"glass": "#2d3b47"
+},
+"b/1224": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#28313a"
+},
+"b/1225": {
+"style": "ribbon",
+"wall": "#c4bcae",
+"glass": "#28313a"
+},
+"b/1227": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
+},
+"b/1238": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#33404a"
+},
+"b/1260": {
+"style": "ribbon",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
+},
+"b/1263": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#2b353f"
+},
+"b/1264": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#2b353f"
+},
+"b/1298": {
+"style": "concrete",
+"wall": "#9a9893",
+"glass": "#2d3b47"
+},
+"b/1299": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#33404a"
+},
+"b/1307": {
+"style": "concrete",
+"wall": "#c4bcae",
+"glass": "#2d3b47"
+},
+"b/1311": {
+"style": "concrete",
+"wall": "#b0a99c",
+"glass": "#2b353f"
+},
+"b/1335": {
+"style": "concrete",
+"wall": "#a9a7a0",
+"glass": "#2d3b47"
+},
+"b/1336": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#2d3b47"
+},
+"b/1340": {
+"style": "concrete",
+"wall": "#bab8b0",
+"glass": "#2d3b47"
+},
+"b/1343": {
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#28313a"
+},
+"b/1349": {
+"style": "tan",
+"wall": "#c9c8c2",
+"glass": "#2b353f"
+},
+"b/1360": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#33404a"
+},
+"b/1364": {
+"style": "ribbon",
+"wall": "#9a9893",
+"glass": "#2d3b47"
+},
+"b/1368": {
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#2b353f"
+},
+"b/1370": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#33404a"
+},
+"b/1375": {
+"style": "tan",
+"wall": "#c4bcae",
+"glass": "#33404a"
+},
+"b/1376": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#28313a"
+},
+"b/1378": {
+"style": "tan",
+"wall": "#d3d0c8",
+"glass": "#2d3b47"
+},
+"b/1381": {
+"style": "ribbon",
+"wall": "#bab8b0",
+"glass": "#28313a"
+},
+"b/1393": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#33404a"
+},
+"b/1396": {
+"style": "concrete",
+"wall": "#d3d0c8",
+"glass": "#2b353f"
+},
+"b/1399": {
+"style": "ribbon",
+"wall": "#c9c8c2",
+"glass": "#28313a"
 }
 }

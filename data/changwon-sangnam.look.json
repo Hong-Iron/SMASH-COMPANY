@@ -1321,6 +1321,11 @@
 "wall": "#a9a7a0",
 "glass": "#28313a"
 },
+"b/540": {
+"style": "tan",
+"wall": "#b0a99c",
+"glass": "#2b353f"
+},
 "b/551": {
 "style": "ribbon",
 "wall": "#bab8b0",
@@ -1575,11 +1580,6 @@
 "style": "tan",
 "wall": "#b0a99c",
 "glass": "#33404a"
-},
-"b/771": {
-"style": "tan",
-"wall": "#bab8b0",
-"glass": "#2b353f"
 },
 "b/772": {
 "style": "glass",
