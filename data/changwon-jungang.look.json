@@ -616,11 +616,6 @@
 "wall": "#c4bcae",
 "glass": "#2b353f"
 },
-"b/620": {
-"style": "ribbon",
-"wall": "#9a9893",
-"glass": "#2b353f"
-},
 "b/622": {
 "style": "tan",
 "wall": "#c4bcae",
@@ -850,11 +845,6 @@
 "style": "tan",
 "wall": "#9a9893",
 "glass": "#28313a"
-},
-"b/1048": {
-"style": "concrete",
-"wall": "#b0a99c",
-"glass": "#33404a"
 },
 "b/1053": {
 "style": "tan",
@@ -1306,6 +1296,11 @@
 "wall": "#a9a7a0",
 "glass": "#33404a"
 },
+"b/1539": {
+"style": "ribbon",
+"wall": "#a9a7a0",
+"glass": "#2d3b47"
+},
 "b/1540": {
 "style": "tan",
 "wall": "#bab8b0",
@@ -1380,6 +1375,11 @@
 "style": "tan",
 "wall": "#c9c8c2",
 "glass": "#28313a"
+},
+"b/1841": {
+"style": "tan",
+"wall": "#a9a7a0",
+"glass": "#2b353f"
 },
 "b/1843": {
 "style": "tan",

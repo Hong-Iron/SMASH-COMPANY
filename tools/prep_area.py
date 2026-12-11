@@ -39,8 +39,8 @@ OFF_NAME = re.compile(r"아파트|빌라|주택|오피스텔|초등학교|중학
                       r"타워팰리스|엠프리스|르웨스트|미르웰|드미라벨|아카데미스위트|[Pp]ost ?[Vv]ille|VIEW$|자원화시설|겸재정선미술관|식물문화센터|역\(\d호선\)|"
                       r"관사|도민의집|통일관|통계사무소|발전연구원|아트홀|공연장|소극장|정수장|관제센터|어린이회관|경기장|체육관|구민|청소년수련관|청소년청년센터|대학|교사동|오피앙|에테르노|엠밸리|고용복지|복지공단|한강자이|피엔폴루스|루시아 청담|^[가-힣]{1,3}암$|"
                       r"원룸|가스터빈|스팀터빈|터빈발전|배열회수보일러|열병합|월류수|건강보험공단|국민연금공단|스위첸\s*웰츠타워|경로당|행복타운|행복주택|임대주택|"
-                      r"오퓨런스|보보카운티|^센터스퀘어$|리쳄블|바비엥|프레이저플레이스|홈즈스테이|소미스테이|[Vv]ill$|"
-                      r"정토회|침례회|신학|디지털포렌식|법률구조공단|공관(\s|$)|상수도|아리수|자치회관|자원봉사센터|공부방|민주당|국민의힘|중앙당사")   # 11-22: 서초 오퓨런스·등촌 보보카운티뷰·센터스퀘어 apartments, 충정로 SK리쳄블 officetel, serviced residences (바비엥, 프레이저플레이스, 홈즈스테이), 근린 rooms (소미스테이, Esquisse-Vill), 정토회관·침례회 총회·신학연구원, 대검 포렌식센터, 법률구조공단, 베트남 공관, city water HQs, 동 자치회관, 구 자원봉사센터, 청소년공부방, party HQs   # 11-20: rented one-rooms, a fab's own gas-turbine power plant (locked like 발전소), city sewage works, welfare agencies (like 복지공단), 울산 스위첸 웰츠타워 apartments   # 11-09: 창원 도지사 관사·공공기관·시립 공연장, 의왕 절·정수장   # 11-09: 한남 대통령 관저, 대치 타워팰리스, 마곡 시니어 주거·오피스텔   # public culture halls (city/district-run), foreign cultural centres   # apartment complexes named ○○마을 (판교 봇들마을·백현마을), 과천 lot names   # 11-09: 과천 단독주택 lots, row houses, public halls, power plants    # temples the 사찰/절$ rule misses (11-08)
+                      r"현대 ?41타워|하이페리온|실내수영장|건강보험심사평가원|보호관찰소|농산물품질관리원|충청남도후생관|국민체육센터|복합문화센터|청년나래가|국민연금|수림하우스|송파학사|초소$|복지회관$|위성관제|조폐공사|교육과학연구원|교육정보원|인권교육센터|기상슈퍼컴퓨터|기상청|네스코 ?로와|취락구조|궁마을 ?\d|오퓨런스|보보카운티|^센터스퀘어$|리쳄블|바비엥|프레이저플레이스|홈즈스테이|소미스테이|[Vv]ill$|"
+                      r"정토회|침례회|신학|디지털포렌식|법률구조공단|공관(\s|$)|상수도|아리수|자치회관|자원봉사센터|공부방|민주당|국민의힘|중앙당사")   # 12-11: 목동 현대41타워·하이페리온 주상복합, 사당 네스코 로와 오피스텔, 수서 취락구조 궁마을 집, 위례 송파학사(기숙사)·초소, 창원 서상복지회관, 부산 연산동 수림하우스 공동주택, 대전 보호관찰소·농관원·충남 후생관·구 국민체육센터·복합문화센터, 수원 LH 청년나래가 주택·국민연금 사옥, 잠실실내수영장, 원주 심평원(준정부기관), 대덕 KT 위성관제소·조폐공사 연구소(보안시설)·대전교육청 기관   # 11-22: 서초 오퓨런스·등촌 보보카운티뷰·센터스퀘어 apartments, 충정로 SK리쳄블 officetel, serviced residences (바비엥, 프레이저플레이스, 홈즈스테이), 근린 rooms (소미스테이, Esquisse-Vill), 정토회관·침례회 총회·신학연구원, 대검 포렌식센터, 법률구조공단, 베트남 공관, city water HQs, 동 자치회관, 구 자원봉사센터, 청소년공부방, party HQs   # 11-20: rented one-rooms, a fab's own gas-turbine power plant (locked like 발전소), city sewage works, welfare agencies (like 복지공단), 울산 스위첸 웰츠타워 apartments   # 11-09: 창원 도지사 관사·공공기관·시립 공연장, 의왕 절·정수장   # 11-09: 한남 대통령 관저, 대치 타워팰리스, 마곡 시니어 주거·오피스텔   # public culture halls (city/district-run), foreign cultural centres   # apartment complexes named ○○마을 (판교 봇들마을·백현마을), 과천 lot names   # 11-09: 과천 단독주택 lots, row houses, public halls, power plants    # temples the 사찰/절$ rule misses (11-08)
 
 
 # homes without a use code (e.g. all of Daegu in 건물통합정보): apartment brands, and complex blocks numbered "101동"
@@ -80,7 +80,7 @@ def label(n):
     if m: n = m.group(1) if COMPANY.search(m.group(1)) else ""
     if re.fullmatch(r"[가-힣]{2,4}\s*건축물", n): return ""                # "박우태 건축물": an owner's name
     # "노영화씨창고", "고분기씨 숙박시설 신축공사": Mr. ○○'s (not companies like "케이씨씨 공장", "제이씨 빌딩")
-    if re.fullmatch(r"[가-힣]{2,4}씨\s*(?:창고|공장|건물|주택|사무실|상가|축사)", n) or re.match(r"[가-힣]{3}씨\s.*(?:신축|증축|공사)", n):
+    if re.fullmatch(r"[가-힣]{2,4}씨\s*(?:창고|공장|건물|주택|사무실|상가|축사)", n) or re.match(r"[가-힣]{3}씨\s*\S*(?:신축|증축|공사)", n):
         return ""
     m = re.match(r"^(?:공장|창고|사무소|상가|건물|근린생활시설|판매시설|공장동|사무동)\s*\((.+)\)$", n)   # "공장 (윤태영)": a use word + the owner
     if m: n = m.group(1) if COMPANY.search(m.group(1)) else ""
@@ -301,7 +301,7 @@ OVR = json.loads((ROOT / "overrides.json").read_text(encoding="utf-8")).get(AID,
 # areas.json lockVW (11-22, 등촌·독산·충정로 mix offices with villas): the VWorld record matched to a building can be the
 # 도로명주소 entry with no use code while the 건물통합정보 entry under it says 다세대주택, so any record covering half the
 # footprint with a home/care/worship use, or a complex name like "다가구용단독주택(9가구)" or "고시원", locks it
-DC_OFF = re.compile(r"주택|아파트(?!형)|기숙사|고시원|노인정|경로당|어린이집|유치원|사제관|요양|원룸|다세대|다가구")
+DC_OFF = re.compile(r"오피스텔|주택|아파트(?!형)|기숙사|고시원|노인정|경로당|어린이집|유치원|사제관|요양|원룸|다세대|다가구")
 VW_BAD = [v for v in vw if v["area"] > 0 and (v["use"] in VW_OFF or DC_OFF.search(v.get("dc") or "")
                                               or (v["use"] not in VW_USE and APT_NAME.search(v.get("dc") or "")
                                                   and not WORK_NAME.search(v.get("dc") or "")))
@@ -372,11 +372,14 @@ for b in items:
     # 페어몬트 앰배서더 have no use code either, so the rule stops at 30 m
     if not off and AREA.get("lockVW"):
         bare = btype in ("yes", None, "part") and not (v and v["use"]) and not (t.get("shop") or t.get("amenity")) and h < 30
-        if vw_home(b) or (parent and vw_home(parent)) or (bare and not BARE_WORK.search(name + " " + addr)):
+        # ... except on OSM industrial land, where an untyped low building is a factory (삼성 기흥·수원 fabs, 12-11)
+        if vw_home(b) or (parent and vw_home(parent)) or (bare and not BARE_WORK.search(name + " " + addr) and not on_resid(b["c"], INDUS)):
             off = True; n_vw += 1
     # overrides.json "work": an office the map data calls a home (SM 사옥 = 아크로 서울포레스트 D TOWER, OSM building=apartments)
-    ov = OVR.get(b["osm"]) or {}
+    # a VWorld-only building has no OSM id: "name:<its name>" keys it (예술의전당 한가람디자인미술관, 우면 R&D센터)
+    ov = OVR.get(b["osm"]) or OVR.get("name:" + name) or {}
     if ov.get("work"): off = False; btype = "office"
+    if ov.get("home"): off = True     # a home the map data does not name (송파학사 middle block)
     if ov.get("name"): name = ov["name"]
     if btype == "roof": kind = "canopy"
     elif off: kind = "off"

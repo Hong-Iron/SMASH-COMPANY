@@ -179,16 +179,6 @@
 "wall": "#c4bcae",
 "glass": "#2b353f"
 },
-"b/108": {
-"style": "concrete",
-"wall": "#d3d0c8",
-"glass": "#28313a"
-},
-"b/109": {
-"style": "concrete",
-"wall": "#b0a99c",
-"glass": "#2b353f"
-},
 "b/110": {
 "style": "ribbon",
 "wall": "#9a9893",
@@ -679,6 +669,11 @@
 "wall": "#bab8b0",
 "glass": "#2d3b47"
 },
+"b/850": {
+"style": "tan",
+"wall": "#c9c8c2",
+"glass": "#33404a"
+},
 "b/862": {
 "style": "tan",
 "wall": "#b0a99c",
@@ -887,6 +882,11 @@
 "b/1387": {
 "style": "ribbon",
 "wall": "#a9a7a0",
+"glass": "#2b353f"
+},
+"b/1391": {
+"style": "tan",
+"wall": "#9a9893",
 "glass": "#2b353f"
 },
 "b/1394": {

@@ -305,11 +305,6 @@
 "wall": "#c9c8c2",
 "glass": "#2b353f"
 },
-"b/191": {
-"style": "tan",
-"wall": "#c4bcae",
-"glass": "#2d3b47"
-},
 "b/193": {
 "style": "concrete",
 "wall": "#b0a99c",
@@ -750,6 +745,11 @@
 "style": "concrete",
 "wall": "#d3d0c8",
 "glass": "#2b353f"
+},
+"b/797": {
+"style": "ribbon",
+"wall": "#9a9893",
+"glass": "#33404a"
 },
 "b/815": {
 "style": "ribbon",

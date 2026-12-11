@@ -211,11 +211,6 @@
 "wall": "#a9b2ba",
 "frame": "#7d858b"
 },
-"b/106": {
-"style": "concrete",
-"wall": "#a9a7a0",
-"glass": "#2d3b47"
-},
 "b/132": {
 "style": "glass",
 "glass": "#3a5266",
@@ -1754,6 +1749,11 @@
 "b/1380": {
 "style": "ribbon",
 "wall": "#9a9893",
+"glass": "#28313a"
+},
+"b/1381": {
+"style": "ribbon",
+"wall": "#bab8b0",
 "glass": "#28313a"
 },
 "b/1382": {
